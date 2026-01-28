@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #3b241c;
+  color: #f4ecd8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.landing-wrapper {
+  width: 100;  
+  max-width: 420px;
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.brand-logo {
+  width: 110px;
+  margin-bottom: 20px;
+}
+
+.tagline {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  color: #e6c36a;
+  margin-bottom: 10px;
+}
+
+.brand-text {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 22px;
+  color: #efe3c4;
+}
+
+.launch-badge {
+  display: inline-block;
+  background-color: #e6c36a;
+  color: #3b241c;
+  padding: 6px 14px;
+  border-radius: 18px;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.email-section {
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.email-section input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.email-section button {
+  padding: 10px 16px;
+  background-color: #e6c36a;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  color: #3b241c;
+  border-radius: 0 4px 4px 0;
+}
+
+.email-section button:hover {
+  opacity: 0.9;
+}
+
+.social-links i {
+  margin: 10px;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.social-links i:hover {
+  color: #e6c36a;
+}
+
+@media (max-width: 480px) {
+  .tagline {
+    font-size: 24px;
+  }
+  .email-section{
+    flex-direction: column;
+  }
+  .email-section input {
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+
+  .email-section button {
+    border-radius: 4px;
+    width: 100%;
+  }
+
+}
+.text-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #e6c36a;
+  margin-bottom: 14px;
+  letter-spacing: 1px;
+}
